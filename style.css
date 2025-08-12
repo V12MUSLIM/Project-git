@@ -10,7 +10,7 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background: linear-gradient(to right, #667eea 0%, #7e4dae 100%);
+  background: linear-gradient(to right, #ea6666 0%, #4d53ae 100%);
 }
 
 .counter-container {
